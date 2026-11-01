@@ -3,7 +3,7 @@
   "stock_code": "000100",
   "corp_code": "00145109",
   "basis": "연결 기준. OpenDART 손익·현금흐름은 보고서 누적값이며, Quarterly는 누적값 간 차이로 단일분기 값을 환산합니다.",
-  "updated_at": "2026-10-29T10:10:27.198268+00:00",
+  "updated_at": "2026-11-01T06:45:30.962218+00:00",
   "source": {
     "provider": "OpenDART 단일회사 재무제표 API",
     "report_url": "https://dart.fss.or.kr/navi/searchNavi.do?naviCode=B001&naviCrpCik=00145109"
