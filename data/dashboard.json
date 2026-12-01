@@ -3,7 +3,7 @@
   "stock_code": "000100",
   "corp_code": "00145109",
   "basis": "연결 기준. OpenDART 손익·현금흐름은 보고서 누적값이며, Quarterly는 누적값 간 차이로 단일분기 값을 환산합니다.",
-  "updated_at": "2026-11-01T06:45:30.962218+00:00",
+  "updated_at": "2026-12-01T16:32:17.918445+00:00",
   "source": {
     "provider": "OpenDART 단일회사 재무제표 API",
     "report_url": "https://dart.fss.or.kr/navi/searchNavi.do?naviCode=B001&naviCrpCik=00145109"
@@ -997,6 +997,29 @@
       "cash_and_cash_equivalents": 427947466526.0,
       "accounts_receivable": 680950673651.0,
       "inventory": 419982315863.0
+    },
+    {
+      "year": 2026,
+      "report_code": "11014",
+      "report_name": "3분기보고서",
+      "period_order": 3,
+      "revenue": 604309082552.0,
+      "operating_income": 33205812237.0,
+      "profit_before_tax": 19941501771.0,
+      "net_income": 16954474806.0,
+      "current_assets": 1557326453802.0,
+      "noncurrent_assets": 1737968733151.0,
+      "total_assets": 3295295186953.0,
+      "current_liabilities": 679659369126.0,
+      "noncurrent_liabilities": 150827368899.0,
+      "total_liabilities": 830486738025.0,
+      "total_equity": 2464808448928.0,
+      "operating_cash_flow": 147998241658.0,
+      "investing_cash_flow": -132424677373.0,
+      "financing_cash_flow": 16944547298.0,
+      "cash_and_cash_equivalents": 378751249136.0,
+      "accounts_receivable": 648908573851.0,
+      "inventory": 390414867372.0
     }
   ],
   "ratios": [
@@ -1601,6 +1624,20 @@
       "roe_pct": 2.8285629115394024,
       "cfo_conversion_pct": 119.20150889796999,
       "dso_days": 376.9756089984416
+    },
+    {
+      "year": 2026,
+      "period_label": null,
+      "revenue_growth_pct": -5.495742031943623,
+      "operating_margin_pct": 5.49483918010494,
+      "net_margin_pct": 2.805596555722971,
+      "current_ratio_pct": 229.1333754148973,
+      "debt_to_equity_pct": 33.69376384547031,
+      "equity_ratio_pct": 74.79780441785215,
+      "roa_pct": 0.5117891131852675,
+      "roe_pct": 0.6869998662009782,
+      "cfo_conversion_pct": 872.9155184779011,
+      "dso_days": 401.6145374552286
     }
   ],
   "annual_financials": [
@@ -3455,6 +3492,30 @@
       "cash_and_cash_equivalents": 427947466526.0,
       "accounts_receivable": 680950673651.0,
       "inventory": 419982315863.0
+    },
+    {
+      "year": 2026,
+      "period_order": 3,
+      "period_label": "2026 Q3",
+      "quarter": 3,
+      "days_in_period": 92,
+      "revenue": -35142615758.0,
+      "operating_income": -33663323030.0,
+      "profit_before_tax": -68432551459.0,
+      "net_income": -51089972229.0,
+      "operating_cash_flow": 66888234071.0,
+      "investing_cash_flow": -97324965276.0,
+      "financing_cash_flow": -15376011021.0,
+      "current_assets": 1557326453802.0,
+      "noncurrent_assets": 1737968733151.0,
+      "total_assets": 3295295186953.0,
+      "current_liabilities": 679659369126.0,
+      "noncurrent_liabilities": 150827368899.0,
+      "total_liabilities": 830486738025.0,
+      "total_equity": 2464808448928.0,
+      "cash_and_cash_equivalents": 378751249136.0,
+      "accounts_receivable": 648908573851.0,
+      "inventory": 390414867372.0
     }
   ],
   "quarterly_ratios": [
@@ -4045,6 +4106,20 @@
       "roe_pct": 1.8571953205970688,
       "cfo_conversion_pct": 98.39213443966295,
       "dso_days": 533.4014730369935
+    },
+    {
+      "year": 2026,
+      "period_label": "2026 Q3",
+      "revenue_growth_pct": -131.19024385841502,
+      "operating_margin_pct": 95.79060153579134,
+      "net_margin_pct": 145.37896831817275,
+      "current_ratio_pct": 229.1333754148973,
+      "debt_to_equity_pct": 33.69376384547031,
+      "equity_ratio_pct": 74.79780441785215,
+      "roa_pct": -1.5422059296396855,
+      "roe_pct": -2.0701793766630634,
+      "cfo_conversion_pct": -130.92243184472215,
+      "dso_days": -1740.7220283870367
     }
   ]
 }
